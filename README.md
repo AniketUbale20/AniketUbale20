@@ -1,6 +1,6 @@
 # Aniket Ubale
 
-**Data Analytics and Machine Learning | Final-year Computer Engineering student (AI/ML)**
+**Data Analytics and Machine Learning | (AI/ML)**
 
 I analyse real-world datasets, build predictive models, and present the results in clear dashboards and documented notebooks.
 
